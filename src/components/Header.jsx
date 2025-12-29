@@ -1,3 +1,7 @@
-export default function (){
-    return <h2>Talent track</h2>;
+export default function Header() {
+  return (
+    <header style={{ padding: "10px", borderBottom: "1px solid #ccc" }}>
+      <h2>TalentTrack</h2>
+    </header>
+  );
 }

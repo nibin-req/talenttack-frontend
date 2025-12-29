@@ -4,21 +4,17 @@ import viteLogo from '/vite.svg'
 import './App.css'
 import Header from './components/Header';
 import Home from './pages/Home';
-import Mainlayout from "./layout/Mainlayout";
+import MainLayout from "./layout/MainLayout";
 import Dashboard from "./pages/Dashboard";
 
-
-function App() {
+export default function App() {
   return (
-
- <Mainlayout>
- <Dashboard/>
- </Mainlayout>
-
+    <MainLayout>
+      <Dashboard />
+    </MainLayout>
   );
 }
 
-export default App;
 // function App() {
 //   const [count, setCount] = useState(0)
 
